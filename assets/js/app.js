@@ -19,10 +19,45 @@ const savePlantBtn = document.getElementById("savePlantBtn");
 const plantModal = document.getElementById("plantModal");
 
 
+//Remove Functionality
 
+function onDelete(ele) {
 
+    let removeId = ele.closest("tr").id;
 
+    let result = confirm("Are you sure you want to delete this plant?");
 
+    if (result) {
+
+        let index = plantArr.findIndex(plant => {
+            return plant.plantId === removeId;
+        });
+
+        if (index !== -1) {
+
+            plantArr.splice(index, 1);
+
+        }
+
+        if (editId === removeId) {
+
+            editId = null;
+
+            plantForm.reset();
+
+            onModalHide();
+
+        }
+
+        saveToLocalStorage();
+
+        createList(plantArr);
+
+        alert("Plant Deleted Successfully!");
+
+    }
+
+}
 
 
 
