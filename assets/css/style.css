@@ -1,0 +1,69 @@
+
+body {
+    background-color: #f4f8f3 !important;
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: #198754;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+/* Heading */
+
+h2 {
+    font-weight: bold;
+}
+
+/* Cards */
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* Table */
+
+.table {
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #198754;
+    color: white;
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 15px;
+}
+
+/* Plant Name */
+
+.table tbody td:nth-child(2) {
+    color: #198754;
+    font-weight: bold;
+}
+
+/* Low Stock */
+
+.badge {
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+/* Add Button */
+
+.btn-success {
+    background-color: #198754;
+}
